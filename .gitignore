@@ -1,5 +1,10 @@
 node_modules
-dist
-.next
+backend/node_modules
+frontend/node_modules
+
+backend/dist
+frontend/.next
+
 .env
-.env.local
+.env.*
+!.env.example
